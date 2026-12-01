@@ -11,7 +11,7 @@ The visual direction takes cues from independent and modern classical labels: pa
 | # | Section | Content |
 | --- | --- | --- |
 | 01 | **Experience** (the centrepiece) | Jazz at Lincoln Center Shanghai · KC Voice 2025 & 2026 · Student Council · SAD Music Healing Project · charity single · Startup UCLA / Re-Cloth · bands Infinity and 70%Soul |
-| 02 | **Works** | A custom recordings player (Goodnight and Kismet are live, three slots open), three performance and field films (70%Soul, Starry Heart, Jazz at Lincoln Center), a Music × Management statement, and four English case files |
+| 02 | **Works** | A custom recordings player (Goodnight, Kismet, Starry Heart and Elopement are live, one slot open), three performance and field films (70%Soul, Starry Heart, Jazz at Lincoln Center), a Music × Management statement, and four English case files |
 | 03 | **Achievements** | Three equal recognition cards — TOPIK, SIC, AP — each with the full certificate scan |
 | 04 | **Contact** | Email, barcode detail, footer |
 
@@ -40,7 +40,7 @@ Then open http://localhost:8000.
 - **Achievements** now has three equal recognition cards: **TOPIK I — Level 2**, **SIC Regional Bronze Award** and **AP Scholar with Honor Award**. Each card shows the full certificate scan with no redaction and links to the original file.
 - Case files now lead with a timeline and interleave the selected images between the narrative sections.
 - The Lincoln internship film notes that the opening performance is the Shanghai Lincoln Jazz Big Band playing "Seasons of Love".
-- Goodnight, Kismet, the five gallery photos, the two band images, the 70%Soul logo and all three films (70%Soul at Battle of the Bands, Starry Heart, Jazz at Lincoln Center internship) are now connected. Three recordings (A3–A5), a dedicated solo portrait and a Wenqi Home group photo are still to come.
+- Goodnight, Kismet, Starry Heart, Elopement, the five gallery photos, the two band images, the 70%Soul logo and all three films (70%Soul at Battle of the Bands, Starry Heart, Jazz at Lincoln Center internship) are now connected. Four recordings (A1–A4) are connected; the fifth slot, a dedicated solo portrait and a Wenqi Home group photo are still to come.
 - The four **Case files** (KC Voice 2025, EcoStudent Thrift Shop, SAD Music Healing Project, Student Council Operations) are English narratives built from selected photographs, pitch slides and document pages. Source documents with names, student IDs or sign-up links are not published.
 - The contact section displays `zoeysun0531@gmail.com` as plain, selectable text and includes a **Copy email** button that writes the address to the clipboard and confirms it with a toast. The mobile menu footer shows the same address.
 
@@ -48,13 +48,9 @@ Then open http://localhost:8000.
 
 ## 1. Recordings
 
-Two tracks are already connected: **Goodnight** (`01.m4a`) and **Kismet** (`02.mp3`). Three slots are deliberately hidden for now. Put the remaining audio in **`music/`**:
+Four tracks are connected: **Goodnight** (`01.m4a`), **Kismet** (`02.mp3`), **Starry Heart** (`03-starry-heart.mp3`) and **Elopement** (`04-elopement.mp3`). The fifth slot is deliberately hidden for now. Put any remaining audio in **`music/`**:
 
 ```
-music/01.mp3
-music/02.mp3
-music/03.mp3
-music/04.mp3
 music/05.mp3
 ```
 

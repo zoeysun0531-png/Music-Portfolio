@@ -1,12 +1,8 @@
 # music / recordings
 
-Two tracks are already connected: `01.m4a` (Goodnight) and `02.mp3` (Kismet). Add the remaining three:
+Four tracks are connected: `01.m4a` (Goodnight), `02.mp3` (Kismet), `03-starry-heart.mp3` (Starry Heart) and `04-elopement.mp3` (Elopement). Add the final slot if needed:
 
 ```
-01.mp3
-02.mp3
-03.mp3
-04.mp3
 05.mp3
 ```
 
